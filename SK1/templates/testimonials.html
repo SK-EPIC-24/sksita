@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials | S.I.T.A – Odissi Dance Academy</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top" style="background: linear-gradient(135deg, #F8F5F0 0%, rgba(92, 15, 28, 0.05) 100%); border-bottom: 2px solid #C9A646;">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="/index.html">
+                <img src="/images/logo.svg" height="40" alt="S.I.T.A Logo" style="filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/templates/explore.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/templates/gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/templates/testimonials.html">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/templates/contact.html">Contact</a></li>
+                    <li class="nav-item" id="loginNavItem"><a class="nav-link" href="/templates/login.html" style="font-weight: 600; color: #5A0F1C; margin-left: 1rem;">👤 Login</a></li>
+                    <li class="nav-item" id="logoutNavItem" style="display: none;"><a class="nav-link logout-btn" href="#" style="font-weight: 600; color: #5A0F1C; margin-left: 1rem;">🚪 Logout</a></li>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE HERO ========== -->
+    <section style="background: linear-gradient(135deg, #5A0F1C 0%, #8B1538 100%); color: white; padding: 5rem 2rem; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem; color: white;">Student Testimonials</h1>
+            <p style="font-size: 1.3rem; color: #D4B896;">Hear from our dancers about their transformative journey</p>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIAL CAROUSEL ========== -->
+    <section class="testimonials-section" style="padding: 5rem 2rem;">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Students Say</h2>
+                <p>Real experiences and transformative journeys with S.I.T.A</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <!-- Testimonial 1 -->
+                            <div class="carousel-item active">
+                                <div class="testimonial-card" style="padding: 3rem;">
+                                    <div class="testimonial-stars">
+                                        ⭐⭐⭐⭐⭐
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Learning Odissi at S.I.T.A has been a transformative experience. The guidance from the Guru is personalized, 
+                                        and I've learned not just the dance but the philosophy behind it. Every class feels like a meditation."
+                                    </p>
+                                    <p class="testimonial-author">Priya Sharma</p>
+                                    <p class="testimonial-subtitle">2 years of training • Intermediate Level</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Testimonial 2 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-card" style="padding: 3rem;">
+                                    <div class="testimonial-stars">
+                                        ⭐⭐⭐⭐⭐
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "I came here as a complete beginner, and the instructors made me feel welcomed. The structured curriculum 
+                                        and supportive community helped me progress faster than I expected. I now perform with confidence!"
+                                    </p>
+                                    <p class="testimonial-author">Anika Desai</p>
+                                    <p class="testimonial-subtitle">1.5 years of training • Beginner Level</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Testimonial 3 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-card" style="padding: 3rem;">
+                                    <div class="testimonial-stars">
+                                        ⭐⭐⭐⭐⭐
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "The Guru-Shishya tradition here is authentic and deeply rooted. My Guru has not only taught me dance 
+                                        but has also helped me connect with my cultural roots and inner self. This is a spiritual journey, not just a class."
+                                    </p>
+                                    <p class="testimonial-author">Deepti Patel</p>
+                                    <p class="testimonial-subtitle">3 years of training • Advanced Level</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Testimonial 4 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-card" style="padding: 3rem;">
+                                    <div class="testimonial-stars">
+                                        ⭐⭐⭐⭐⭐
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "S.I.T.A gave me the confidence to pursue my passion for dance. The faculty's dedication and the well-designed 
+                                        curriculum helped me master techniques while understanding the artistic and spiritual dimensions of Odissi."
+                                    </p>
+                                    <p class="testimonial-author">Neha Mukherjee</p>
+                                    <p class="testimonial-subtitle">2.5 years of training • Intermediate Level</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Testimonial 5 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-card" style="padding: 3rem;">
+                                    <div class="testimonial-stars">
+                                        ⭐⭐⭐⭐⭐
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "The beauty of learning at S.I.T.A is that it's not just about perfecting steps—it's about understanding 
+                                        the soul of the dance. Every gesture has meaning, and my Guru ensures I grasp that essence. Truly grateful!"
+                                    </p>
+                                    <p class="testimonial-author">Isha Kapoor</p>
+                                    <p class="testimonial-subtitle">1 year of training • Beginner Level</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Controls -->
+                        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true" style="background: #5A0F1C;"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true" style="background: #5A0F1C;"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIAL CARDS GRID ========== -->
+    <section style="padding: 5rem 2rem; background: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2>More Success Stories</h2>
+                <p>Inspiring journeys of our dedicated students</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "The patience and expertise of the instructors is unparalleled. I've learned more about myself through dance than anywhere else."
+                        </p>
+                        <p class="testimonial-author">Madhu Singh</p>
+                        <p class="testimonial-subtitle">2 years • Advanced Level</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "The most welcoming and professional academy I've ever been part of. My confidence in performing has grown tremendously!"
+                        </p>
+                        <p class="testimonial-author">Rajini Nair</p>
+                        <p class="testimonial-subtitle">1.5 years • Intermediate Level</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "I came to learn a dance form, but I found a family. The sense of community here is truly special and nurturing."
+                        </p>
+                        <p class="testimonial-author">Sunita Das</p>
+                        <p class="testimonial-subtitle">1 year • Beginner Level</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "Every session brings new insights. The way the Guru breaks down complex movements is incredibly helpful and inspiring."
+                        </p>
+                        <p class="testimonial-author">Kavya Menon</p>
+                        <p class="testimonial-subtitle">2.5 years • Advanced Level</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "The spiritual dimension of Odissi is something I never experienced before. It's changed my perspective on life."
+                        </p>
+                        <p class="testimonial-author">Aditi Gupta</p>
+                        <p class="testimonial-subtitle">1.5 years • Intermediate Level</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "The love and passion the instructors have for the art form is contagious. I'm grateful to be learning from them."
+                        </p>
+                        <p class="testimonial-author">Divya Krishnan</p>
+                        <p class="testimonial-subtitle">3 years • Advanced Level</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== STATS SECTION ========== -->
+    <section style="background: linear-gradient(135deg, rgba(201, 166, 70, 0.08) 0%, #F8F5F0 100%); padding: 5rem 2rem;">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-6 mb-4">
+                    <h3 style="font-size: 2.5rem; color: var(--color-maroon); font-weight: 700;">200+</h3>
+                    <p style="font-size: 1.1rem; color: #666;">Students Trained</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <h3 style="font-size: 2.5rem; color: var(--color-maroon); font-weight: 700;">15+</h3>
+                    <p style="font-size: 1.1rem; color: #666;">Years of Experience</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <h3 style="font-size: 2.5rem; color: var(--color-maroon); font-weight: 700;">50+</h3>
+                    <p style="font-size: 1.1rem; color: #666;">Successful Performances</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <h3 style="font-size: 2.5rem; color: var(--color-maroon); font-weight: 700;">5★</h3>
+                    <p style="font-size: 1.1rem; color: #666;">Average Rating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA SECTION ========== -->
+    <section style="background: linear-gradient(135deg, #5A0F1C 0%, #8B1538 100%); color: white; padding: 4rem 2rem; text-align: center;">
+        <div class="container">
+            <h2 style="color: white; font-size: 2.5rem; margin-bottom: 1.5rem;">Start Your Story Today</h2>
+            <p style="font-size: 1.2rem; color: #D4B896; margin-bottom: 2rem;">
+                Join our thriving community of passionate dancers
+            </p>
+            <a href="/templates/contact.html" class="btn btn-primary">Enroll Now</a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="container">
+            <p>S.I.T.A – School of Indian Traditional Arts</p>
+            <div class="footer-quote">
+                "यतो हस्तस्ततो दृष्टि, यतो दृष्टिस्ततो मनः"
+            </div>
+            <p style="font-size: 0.95rem; color: #999;">
+                Where the hand goes, the eyes follow. Where the eyes go, the mind follows.
+            </p>
+            <div class="footer-links">
+                <a href="/index.html">Home</a>
+                <a href="/templates/explore.html">Explore</a>
+                <a href="/templates/gallery.html">Gallery</a>
+                <a href="/templates/testimonials.html">Testimonials</a>
+                <a href="/templates/contact.html">Contact</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 S.I.T.A – School of Indian Traditional Arts. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Login/Logout Handler -->
+    <script>
+        window.addEventListener('load', function() {
+            const userRole = localStorage.getItem('userRole');
+            const loginNavItem = document.getElementById('loginNavItem');
+            const logoutNavItem = document.getElementById('logoutNavItem');
+            
+            if (userRole) {
+                loginNavItem.style.display = 'none';
+                logoutNavItem.style.display = 'block';
+            } else {
+                loginNavItem.style.display = 'block';
+                logoutNavItem.style.display = 'none';
+            }
+        });
+        
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('logout-btn')) {
+                e.preventDefault();
+                localStorage.removeItem('userRole');
+                localStorage.removeItem('userEmail');
+                localStorage.removeItem('loginTime');
+                alert('✅ Logged out successfully');
+                location.reload();
+            }
+        });
+    </script>
+    
+    <!-- Custom JS -->
+    <script src="/js/script.js"></script>
+</body>
+</html>

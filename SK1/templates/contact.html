@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | S.I.T.A – Odissi Dance Academy</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top" style="background: linear-gradient(135deg, #F8F5F0 0%, rgba(92, 15, 28, 0.05) 100%); border-bottom: 2px solid #C9A646;">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="/index.html">
+                <img src="/images/logo.svg" height="40" alt="S.I.T.A Logo" style="filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/templates/explore.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/templates/gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/templates/testimonials.html">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/templates/contact.html">Contact</a></li>
+                    <li class="nav-item" id="loginNavItem"><a class="nav-link" href="/templates/login.html" style="font-weight: 600; color: #5A0F1C; margin-left: 1rem;">👤 Login</a></li>
+                    <li class="nav-item" id="logoutNavItem" style="display: none;"><a class="nav-link logout-btn" href="#" style="font-weight: 600; color: #5A0F1C; margin-left: 1rem;">🚪 Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE HERO ========== -->
+    <section style="background: linear-gradient(135deg, #5A0F1C 0%, #8B1538 100%); color: white; padding: 5rem 2rem; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem; color: white;">Get In Touch</h1>
+            <p style="font-size: 1.3rem; color: #D4B896;">Step into the Sacred Rhythm of Odissi</p>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="section-header">
+                <h2>Contact S.I.T.A</h2>
+                <p>We'd love to hear from you. Reach out with any questions about our classes or if you're ready to begin your journey.</p>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>📍 Address</h4>
+                        <p>
+                            S.I.T.A – School of Indian Traditional Arts<br>
+                            123 Cultural Lane<br>
+                            Arts District, City 560001<br>
+                            India
+                        </p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4>📞 Phone</h4>
+                        <p>
+                            <a href="tel:+91-9876543210" style="color: inherit; text-decoration: none;">
+                                +91 98765 43210
+                            </a><br>
+                            <a href="tel:+91-8765432109" style="color: inherit; text-decoration: none;">
+                                +91 87654 32109
+                            </a>
+                        </p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4>✉️ Email</h4>
+                        <p>
+                            <a href="mailto:info@sitaodissi.com" style="color: inherit; text-decoration: none;">
+                                info@sitaodissi.com
+                            </a><br>
+                            <a href="mailto:classes@sitaodissi.com" style="color: inherit; text-decoration: none;">
+                                classes@sitaodissi.com
+                            </a>
+                        </p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4>🕐 Hours</h4>
+                        <p>
+                            Monday – Friday: 4:00 PM – 8:00 PM<br>
+                            Saturday: 10:00 AM – 2:00 PM<br>
+                            Sunday: By Appointment<br>
+                            <span style="color: #999; font-size: 0.9rem;">Closed on national holidays</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Contact Form (Frontend Only - Saves Locally) -->
+                <div class="contact-form">
+                    <h3 style="color: var(--color-maroon); margin-bottom: 1.5rem; font-size: 1.8rem;">Send Message</h3>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" class="form-control" id="name" placeholder="Your name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" class="form-control" id="email" placeholder="your@email.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="Optional">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" class="form-control" id="subject" placeholder="Your subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Your message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOCIAL MEDIA SECTION ========== -->
+    <section style="padding: 4rem 2rem; background: linear-gradient(135deg, rgba(201, 166, 70, 0.1) 0%, rgba(90, 15, 28, 0.05) 100%);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Connect With Us</h2>
+                <p>Follow S.I.T.A on social media for updates, performances, and inspiring content</p>
+            </div>
+            
+            <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 2rem;">
+                <a href="https://facebook.com/sitaodissi" target="_blank" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; color: #5A0F1C; transition: all 0.3s ease;">
+                    <div style="width: 60px; height: 60px; background: var(--color-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 0.5rem; transition: all 0.3s ease;" class="social-icon">
+                        f
+                    </div>
+                    <span style="font-weight: 600;">Facebook</span>
+                </a>
+                
+                <a href="https://instagram.com/sitaodissi" target="_blank" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; color: #5A0F1C; transition: all 0.3s ease;">
+                    <div style="width: 60px; height: 60px; background: var(--color-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 0.5rem; transition: all 0.3s ease;" class="social-icon">
+                        📷
+                    </div>
+                    <span style="font-weight: 600;">Instagram</span>
+                </a>
+                
+                <a href="https://twitter.com/sitaodissi" target="_blank" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; color: #5A0F1C; transition: all 0.3s ease;">
+                    <div style="width: 60px; height: 60px; background: var(--color-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 0.5rem; transition: all 0.3s ease;" class="social-icon">
+                        𝕏
+                    </div>
+                    <span style="font-weight: 600;">Twitter</span>
+                </a>
+                
+                <a href="https://youtube.com/@sitaodissi" target="_blank" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; color: #5A0F1C; transition: all 0.3s ease;">
+                    <div style="width: 60px; height: 60px; background: var(--color-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 0.5rem; transition: all 0.3s ease;" class="social-icon">
+                        ▶
+                    </div>
+                    <span style="font-weight: 600;">YouTube</span>
+                </a>
+                
+                <a href="https://linkedin.com/company/sitaodissi" target="_blank" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; color: #5A0F1C; transition: all 0.3s ease;">
+                    <div style="width: 60px; height: 60px; background: var(--color-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 0.5rem; transition: all 0.3s ease;" class="social-icon">
+                        in
+                    </div>
+                    <span style="font-weight: 600;">LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQS SECTION ========== -->
+    <section style="padding: 5rem 2rem; background: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <!-- FAQ 1 -->
+                    <div class="accordion-item" style="margin-bottom: 1rem; border: 1px solid #ddd; border-radius: 8px;">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" style="background: linear-gradient(135deg, rgba(201, 166, 70, 0.1) 0%, rgba(90, 15, 28, 0.05) 100%);">
+                                <strong style="color: var(--color-maroon);">Do I need prior dance experience?</strong>
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse" data-bs-parent=".accordion">
+                            <div class="accordion-body">
+                                No, not at all! Our Beginner classes are designed for complete newcomers. We start from the basics and progress at a comfortable pace. 
+                                All you need is passion for learning and dedication.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 2 -->
+                    <div class="accordion-item" style="margin-bottom: 1rem; border: 1px solid #ddd; border-radius: 8px;">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" style="background: linear-gradient(135deg, rgba(201, 166, 70, 0.1) 0%, rgba(90, 15, 28, 0.05) 100%);">
+                                <strong style="color: var(--color-maroon);">What is the class schedule?</strong>
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent=".accordion">
+                            <div class="accordion-body">
+                                We offer classes Monday to Friday from 4:00 PM to 8:00 PM and Saturday mornings from 10:00 AM to 2:00 PM. 
+                                Both regular and intensive sessions are available. Contact us for a detailed schedule.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 3 -->
+                    <div class="accordion-item" style="margin-bottom: 1rem; border: 1px solid #ddd; border-radius: 8px;">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" style="background: linear-gradient(135deg, rgba(201, 166, 70, 0.1) 0%, rgba(90, 15, 28, 0.05) 100%);">
+                                <strong style="color: var(--color-maroon);">How much do classes cost?</strong>
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent=".accordion">
+                            <div class="accordion-body">
+                                Pricing varies based on the class level and duration. We offer monthly, quarterly, and yearly subscription options. 
+                                Please contact us for detailed pricing information and special offers.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 4 -->
+                    <div class="accordion-item" style="margin-bottom: 1rem; border: 1px solid #ddd; border-radius: 8px;">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" style="background: linear-gradient(135deg, rgba(201, 166, 70, 0.1) 0%, rgba(90, 15, 28, 0.05) 100%);">
+                                <strong style="color: var(--color-maroon);">What should I bring to class?</strong>
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent=".accordion">
+                            <div class="accordion-body">
+                                Comfortable clothing that allows full range of movement, water bottle, and a towel. We provide ghungroos (ankle bells) 
+                                for beginners. As you progress, you may want to purchase traditional Odissi costumes.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 5 -->
+                    <div class="accordion-item" style="border: 1px solid #ddd; border-radius: 8px;">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" style="background: linear-gradient(135deg, rgba(201, 166, 70, 0.1) 0%, rgba(90, 15, 28, 0.05) 100%);">
+                                <strong style="color: var(--color-maroon);">Can I attend a trial class?</strong>
+                            </button>
+                        </h2>
+                        <div id="faq5" class="accordion-collapse collapse" data-bs-parent=".accordion">
+                            <div class="accordion-body">
+                                Absolutely! We encourage prospective students to attend a free trial class. This gives you a feel for our teaching style 
+                                and helps us understand your level and goals. Contact us to schedule your trial class.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWSLETTER SECTION ========== -->
+    <section style="background: linear-gradient(135deg, #5A0F1C 0%, #8B1538 100%); color: white; padding: 4rem 2rem;">
+        <div class="container">
+            <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+                <h2 style="color: white; font-size: 2rem; margin-bottom: 1rem;">Stay Connected</h2>
+                <p style="font-size: 1.1rem; color: #D4B896; margin-bottom: 2rem;">
+                    Subscribe to our newsletter for updates, event invitations, and dance tips.
+                </p>
+                <div style="display: flex; gap: 0.5rem;">
+                    <input type="email" placeholder="Enter your email" style="flex: 1; padding: 12px 15px; border: none; border-radius: 5px 0 0 5px; font-family: var(--font-body);">
+                    <button style="padding: 12px 25px; background: var(--color-gold); color: var(--color-maroon); border: none; border-radius: 0 5px 5px 0; font-weight: 600; cursor: pointer; font-family: var(--font-body);">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="container">
+            <p>S.I.T.A – School of Indian Traditional Arts</p>
+            <div class="footer-quote">
+                "यतो हस्तस्ततो दृष्टि, यतो दृष्टिस्ततो मनः"
+            </div>
+            <p style="font-size: 0.95rem; color: #999;">
+                Where the hand goes, the eyes follow. Where the eyes go, the mind follows.
+            </p>
+            <div class="footer-links">
+                <a href="/index.html">Home</a>
+                <a href="/templates/explore.html">Explore</a>
+                <a href="/templates/gallery.html">Gallery</a>
+                <a href="/templates/testimonials.html">Testimonials</a>
+                <a href="/templates/contact.html">Contact</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 S.I.T.A – School of Indian Traditional Arts. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Login/Logout Handler -->
+    <script>
+        window.addEventListener('load', function() {
+            const userRole = localStorage.getItem('userRole');
+            const loginNavItem = document.getElementById('loginNavItem');
+            const logoutNavItem = document.getElementById('logoutNavItem');
+            
+            if (userRole) {
+                loginNavItem.style.display = 'none';
+                logoutNavItem.style.display = 'block';
+            } else {
+                loginNavItem.style.display = 'block';
+                logoutNavItem.style.display = 'none';
+            }
+        });
+        
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('logout-btn')) {
+                e.preventDefault();
+                localStorage.removeItem('userRole');
+                localStorage.removeItem('userEmail');
+                localStorage.removeItem('loginTime');
+                alert('✅ Logged out successfully');
+                location.reload();
+            }
+        });
+    </script>
+    
+    <!-- Custom JS -->
+    <script src="/js/script.js"></script>
+</body>
+</html>

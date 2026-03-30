@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | S.I.T.A</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f8f5f0 0%, #f0ebe4 100%);
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+        }
+
+        .admin-header {
+            background: linear-gradient(135deg, #FFF8E7 0%, #E8D4A8 100%);
+            color: #5A0F1C;
+            padding: 3rem 2rem;
+            margin-bottom: 3rem;
+            position: relative;
+            box-shadow: 0 8px 32px rgba(90, 15, 28, 0.1);
+        }
+
+        .admin-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%235A0F1C' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.1;
+        }
+
+        .admin-header .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .admin-header h1 {
+            margin-bottom: 0.5rem;
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .admin-header p {
+            font-size: 1.05rem;
+            opacity: 0.85;
+            margin: 0;
+            color: #5A0F1C;
+        }
+
+        .logout-btn {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            background: linear-gradient(135deg, #C9A646 0%, #d4b896 100%);
+            color: #5A0F1C;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(201, 166, 70, 0.3);
+            z-index: 10;
+        }
+
+        .logout-btn:hover {
+            background: linear-gradient(135deg, #d4b896 0%, #C9A646 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(201, 166, 70, 0.4);
+        }
+
+        .logout-btn:active {
+            transform: translateY(0);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            border-left: 5px solid #C9A646;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, transparent 0%, rgba(201, 166, 70, 0.05) 100%);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        .stat-card h3 {
+            color: #5A0F1C;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stat-card p {
+            color: #888;
+            margin: 0;
+            font-size: 0.95rem;
+            font-weight: 500;
+            position: relative;
+            z-index: 1;
+        }
+
+        .submissions-section {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            margin-bottom: 3rem;
+        }
+
+        .submissions-section h2 {
+            color: #5A0F1C;
+            margin-bottom: 2rem;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .submission-card {
+            background: linear-gradient(135deg, #fafafa 0%, #f5f5f5 100%);
+            padding: 1.75rem;
+            border-left: 5px solid #C9A646;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+        }
+
+        .submission-card:hover {
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            border-color: #e0e0e0;
+        }
+
+        .submission-info {
+            flex: 1;
+        }
+
+        .submission-info h5 {
+            color: #5A0F1C;
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .submission-info p {
+            color: #555;
+            margin-bottom: 0.4rem;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .submission-info strong {
+            color: #5A0F1C;
+            font-weight: 600;
+        }
+
+        .submission-time {
+            color: #999;
+            font-size: 0.85rem;
+            margin-top: 0.75rem;
+        }
+
+        .submission-actions {
+            margin-left: 1rem;
+            flex-shrink: 0;
+        }
+
+        .delete-btn {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(231, 76, 60, 0.2);
+        }
+
+        .delete-btn:hover {
+            background: linear-gradient(135deg, #c0392b 0%, #a93226 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+        }
+
+        .delete-btn:active {
+            transform: translateY(0);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 4rem 2rem;
+            color: #999;
+        }
+
+        .empty-state p {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .admin-header {
+                padding: 2rem 1rem;
+            }
+
+            .admin-header h1 {
+                font-size: 2rem;
+            }
+
+            .logout-btn {
+                position: static;
+                width: 100%;
+                margin-top: 1rem;
+                padding: 12px 16px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .submission-card {
+                flex-direction: column;
+            }
+
+            .submission-actions {
+                margin-left: 0;
+                margin-top: 1rem;
+                width: 100%;
+            }
+
+            .delete-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="logout-btn" onclick="logout()">🚪 Logout</button>
+
+    <div class="admin-header">
+        <div class="container">
+            <h1>Admin Dashboard</h1>
+            <p id="userInfo"></p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3 id="totalSubmissions">0</h3>
+                <p>Total Submissions</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="totalUsers">0</h3>
+                <p>Unique Visitors</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="lastSubmission">---</h3>
+                <p>Last Submission</p>
+            </div>
+        </div>
+
+        <div class="submissions-section">
+            <h2 style="color: #5A0F1C; margin-bottom: 2rem;">📋 Form Submissions</h2>
+            <div id="submissionsContainer"></div>
+        </div>
+    </div>
+
+    <script>
+        // Check if admin is logged in
+        function checkAdminAccess() {
+            const userRole = localStorage.getItem('userRole');
+            if (userRole !== 'admin') {
+                alert('❌ Access Denied. Admin login required.');
+                window.location.href = '/templates/login.html';
+            }
+        }
+
+        function loadAdminData() {
+            checkAdminAccess();
+            
+            const userEmail = localStorage.getItem('userEmail');
+            const loginTime = localStorage.getItem('loginTime');
+            document.getElementById('userInfo').innerHTML = `<strong>${userEmail}</strong> • Logged in: ${loginTime}`;
+            
+            const submissions = JSON.parse(localStorage.getItem('submissions')) || [];
+            
+            // Load stats
+            document.getElementById('totalSubmissions').textContent = submissions.length;
+            document.getElementById('totalUsers').textContent = submissions.length > 0 ? submissions.length : '0';
+            
+            if (submissions.length > 0) {
+                document.getElementById('lastSubmission').textContent = submissions[0].submitted_at.split(',')[0];
+            }
+            
+            // Load submissions
+            const container = document.getElementById('submissionsContainer');
+            
+            if (submissions.length === 0) {
+                container.innerHTML = '<div class="empty-state"><p>No submissions yet</p></div>';
+                return;
+            }
+            
+            container.innerHTML = submissions.map((sub, index) => `
+                <div class="submission-card">
+                    <div class="submission-info">
+                        <h5>👤 ${sub.name}</h5>
+                        <p><strong>📧 Email:</strong> ${sub.email}</p>
+                        ${sub.phone ? `<p><strong>📱 Phone:</strong> ${sub.phone}</p>` : ''}
+                        <p><strong>💬 Subject:</strong> ${sub.subject}</p>
+                        <p><strong>📝 Message:</strong> ${sub.message.substring(0, 100)}${sub.message.length > 100 ? '...' : ''}</p>
+                        <p class="submission-time">📅 ${sub.submitted_at}</p>
+                    </div>
+                    <div class="submission-actions">
+                        <button class="delete-btn" onclick="deleteSubmission(${index})">🗑️ Delete</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function deleteSubmission(index) {
+            if (confirm('Delete this submission?')) {
+                const submissions = JSON.parse(localStorage.getItem('submissions')) || [];
+                submissions.splice(index, 1);
+                localStorage.setItem('submissions', JSON.stringify(submissions));
+                loadAdminData();
+            }
+        }
+
+        function logout() {
+            if (confirm('Are you sure you want to logout?')) {
+                localStorage.removeItem('userRole');
+                localStorage.removeItem('userEmail');
+                localStorage.removeItem('loginTime');
+                window.location.href = '/templates/login.html';
+            }
+        }
+
+        // Load data on page load
+        window.addEventListener('load', loadAdminData);
+    </script>
+</body>
+</html>

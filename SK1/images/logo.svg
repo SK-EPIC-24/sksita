@@ -1,0 +1,31 @@
+<svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular background -->
+  <circle cx="20" cy="20" r="20" fill="#5A0F1C"/>
+  
+  <!-- Golden circle ring -->
+  <circle cx="20" cy="20" r="18" fill="none" stroke="#C9A646" stroke-width="1.5"/>
+  
+  <!-- Stylized Odissi dancer silhouette -->
+  <g fill="#D4B896">
+    <!-- Head -->
+    <circle cx="20" cy="10" r="2.5"/>
+    
+    <!-- Body - graceful curve -->
+    <path d="M 20 12.5 Q 18 16 18.5 22" stroke="#D4B896" stroke-width="2" fill="none" stroke-linecap="round"/>
+    
+    <!-- Left arm - raised in Odissi pose -->
+    <path d="M 19 14 Q 15 12 13 10" stroke="#D4B896" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    
+    <!-- Right arm - extended -->
+    <path d="M 21 14 Q 25 13 27 15" stroke="#D4B896" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    
+    <!-- Left leg - bent knee pose -->
+    <path d="M 18.5 22 Q 17 26 16 30" stroke="#D4B896" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    
+    <!-- Right leg - supporting -->
+    <path d="M 18.5 22 Q 20 27 21 31" stroke="#D4B896" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Decorative Sanskrit-inspired element (OM symbol concept) -->
+  <text x="20" y="38" font-size="5" font-weight="bold" fill="#C9A646" text-anchor="middle" font-family="serif">S</text>
+</svg>

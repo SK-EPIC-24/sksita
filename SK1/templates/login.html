@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SITA</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #5A0F1C 0%, #8B1538 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Poppins', sans-serif;
+        }
+        .login-container {
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+            max-width: 400px;
+            width: 100%;
+        }
+        .login-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+        .login-header h1 {
+            font-family: 'Playfair Display', serif;
+            color: #5A0F1C;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .login-header p {
+            color: #999;
+            font-size: 0.95rem;
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            color: #5A0F1C;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .form-group input {
+            padding: 12px 15px;
+            border: 2px solid #eee;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: #C9A646;
+            box-shadow: 0 0 10px rgba(201, 166, 70, 0.3);
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #5A0F1C 0%, #8B1538 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .login-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(90, 15, 28, 0.3);
+        }
+        .forgot-link {
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+        .forgot-link a {
+            color: #C9A646;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+        .demo-creds {
+            background: #f0f0f0;
+            padding: 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            margin-top: 1.5rem;
+            border-left: 4px solid #C9A646;
+        }
+        .demo-creds strong {
+            color: #5A0F1C;
+        }
+        .role-selector {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        .role-btn {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #eee;
+            background: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            color: #5A0F1C;
+        }
+        .role-btn.active {
+            background: #5A0F1C;
+            color: white;
+            border-color: #5A0F1C;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <h1>SITA</h1>
+            <p>Spiritual Institute Of Traditional Arts</p>
+        </div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+            </div>
+
+            <button type="submit" class="login-btn">Login</button>
+        </form>
+
+        <div class="forgot-link">
+            <a href="/index.html">← Back to Home</a>
+        </div>
+    </div>
+
+    <script>
+        // Handle login form submission
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value.trim();
+
+            if (!email || !password) {
+                alert('❌ Please enter valid email and password');
+                return;
+            }
+
+            // Check if it's admin login
+            if (email === 'admin@sita.com' && password === 'admin123') {
+                localStorage.setItem('userRole', 'admin');
+                localStorage.setItem('userEmail', email);
+                localStorage.setItem('loginTime', new Date().toLocaleString());
+                alert('✅ Admin login successful!');
+                window.location.href = '/templates/admin-dashboard.html';
+            }
+            // Otherwise treat as user login (accepts any email/password)
+            else {
+                localStorage.setItem('userRole', 'user');
+                localStorage.setItem('userEmail', email);
+                localStorage.setItem('loginTime', new Date().toLocaleString());
+                alert('✅ Login successful!');
+                window.location.href = '/index.html';
+            }
+        });
+    </script>
+</body>
+</html>
